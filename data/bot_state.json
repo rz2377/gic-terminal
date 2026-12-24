@@ -1,4 +1,4 @@
-﻿{
+{
   "sent": [
     "BTC|1H|EMA_FAN|SHORT|1796317200000",
     "XRP|1H|EMA_FAN|SHORT|1796317200000",
@@ -717,7 +717,7 @@
       "id": "DOGE_1798095600",
       "key": "DOGE|1H|EMA_FAN|LONG|1798095600000",
       "ts": 1798095600000,
-      "last_checked_ts": 1798128000000,
+      "last_checked_ts": 1798131600000,
       "symbol": "DOGE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -738,7 +738,7 @@
       "id": "DOGE_1798110000",
       "key": "DOGE|1H|EMA_FAN|LONG|1798110000000",
       "ts": 1798110000000,
-      "last_checked_ts": 1798128000000,
+      "last_checked_ts": 1798131600000,
       "symbol": "DOGE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -759,7 +759,7 @@
       "id": "DOGE_1798117200",
       "key": "DOGE|1H|EMA_FAN|LONG|1798117200000",
       "ts": 1798117200000,
-      "last_checked_ts": 1798128000000,
+      "last_checked_ts": 1798131600000,
       "symbol": "DOGE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -781,7 +781,7 @@
       "key": "HYPE|1H|EMA_FAN|LONG|1798128000000",
       "ts": 1798128000000,
       "sent_ts": 1798131707145,
-      "last_checked_ts": 1798128000000,
+      "last_checked_ts": 1798131600000,
       "symbol": "HYPE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -794,12 +794,12 @@
       "status": "OPEN",
       "tp1_hit": false,
       "result_r": 0.0,
-      "mfe_r": 0.0,
-      "mae_r": 0.0,
-      "user_action": null
+      "mfe_r": 0.25,
+      "mae_r": 0.38,
+      "user_action": "ENTERED"
     }
   ],
-  "last_update_id": 475632908,
+  "last_update_id": 475632910,
   "commands_version": 6,
   "last_weekly_report": "2026-W51",
   "last_monthly_report": "",
