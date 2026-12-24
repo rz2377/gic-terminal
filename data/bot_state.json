@@ -116,7 +116,9 @@
     "DOGE|1H|EMA_FAN|LONG|1798095600000",
     "DOGE|1H|EMA_FAN|LONG|1798110000000",
     "DOGE|1H|EMA_FAN|LONG|1798117200000",
-    "HYPE|1H|EMA_FAN|LONG|1798128000000"
+    "HYPE|1H|EMA_FAN|LONG|1798128000000",
+    "SOL|1H|EMA_FAN|LONG|1798149600000",
+    "HYPE|1H|EMA_FAN|LONG|1798149600000"
   ],
   "signals_log": [
     {
@@ -805,6 +807,52 @@
       "user_action": "ENTERED",
       "exit_price": 68.1571602260338,
       "closed_ts": 1798135200000
+    },
+    {
+      "id": "SOL_1798149600",
+      "key": "SOL|1H|EMA_FAN|LONG|1798149600000",
+      "ts": 1798149600000,
+      "sent_ts": 1798153309986,
+      "last_checked_ts": 1798149600000,
+      "symbol": "SOL",
+      "tf": "1H",
+      "strategy": "EMA-веер 100/7/14/28",
+      "side": "LONG",
+      "entry": 60.889,
+      "stop": 59.313792,
+      "tp1": 64.03941600000002,
+      "tp2": 65.61462400000002,
+      "score": 10,
+      "verdict": "SKIP",
+      "status": "OPEN",
+      "tp1_hit": false,
+      "result_r": 0.0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "user_action": null
+    },
+    {
+      "id": "HYPE_1798149600",
+      "key": "HYPE|1H|EMA_FAN|LONG|1798149600000",
+      "ts": 1798149600000,
+      "sent_ts": 1798153309986,
+      "last_checked_ts": 1798149600000,
+      "symbol": "HYPE",
+      "tf": "1H",
+      "strategy": "EMA-веер 100/7/14/28",
+      "side": "LONG",
+      "entry": 70.046,
+      "stop": 67.82759999999999,
+      "tp1": 74.48280000000004,
+      "tp2": 76.70120000000006,
+      "score": 10,
+      "verdict": "SKIP",
+      "status": "OPEN",
+      "tp1_hit": false,
+      "result_r": 0.0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "user_action": null
     }
   ],
   "last_update_id": 475632910,
@@ -818,7 +866,7 @@
     "send_charts": true
   },
   "news_cache": {
-    "fetched_at": 1798129897.9729216,
+    "fetched_at": 1798153296.8582954,
     "events": [
       {
         "title": "Core PCE Price Index m/m",
@@ -831,11 +879,11 @@
     ]
   },
   "macro_cache": {
-    "fetched_at": 1798137117.5280714,
+    "fetched_at": 1798153296.9149313,
     "fng": 13,
     "fng_label": "Экстр. страх",
-    "btc_d": 54.32,
-    "prev_btc_d": 54.11
+    "btc_d": 54.36,
+    "prev_btc_d": 54.32
   },
   "commands_registered": true,
   "awaiting_input": null
