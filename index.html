@@ -175,8 +175,14 @@
   .ord-row:last-child { border-bottom: none; padding-bottom: 0; }
 
   /* Chart */
-  .chart-box { width: 100%; height: 165px; }
-  .chart-box svg { width: 100%; height: 100%; display: block; }
+  .chart-box { position: relative; width: 100%; height: 175px; touch-action: none; user-select: none; -webkit-user-select: none; }
+  .chart-box svg { width: 100%; height: 100%; display: block; cursor: crosshair; }
+  .chart-tip {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    background: var(--surface-2); border: 1px solid var(--border-hi); border-radius: 9px;
+    padding: 6px 10px; margin-bottom: 8px; font-size: 12px; font-family: var(--mono);
+    min-height: 31px;
+  }
 
   /* Bottom Tab Bar (iOS style) */
   .tabbar {
@@ -272,6 +278,7 @@
         <span>Кривая депозита</span>
         <span id="chartRange" style="font-family:var(--mono);font-size:11px;color:var(--text-3);"></span>
       </div>
+      <div class="chart-tip" id="chartTip"><span style="color:var(--text-3);">Проведи пальцем по графику для деталей</span><span></span></div>
       <div class="chart-box" id="equityChart"></div>
     </div>
   </section>
@@ -542,28 +549,46 @@ function renderOverview() {
   document.getElementById('kpiAvg').innerHTML = `<span class="pos">+${avgW.toFixed(1)}</span> / <span class="neg">-${avgL.toFixed(1)}</span>`;
   document.getElementById('kpiPf').textContent = 'Profit Factor: ' + (pf >= 99 ? '∞' : pf.toFixed(2));
 
-  // Equity curve SVG
+  // Equity curve SVG (interactive touch + mouse crosshair)
   let eq = PERIOD === 'bot' ? (START_DEPOSIT + allClosed.filter(t => t.ts < BOT_START_TS).reduce((s, x) => s + Number(x.pnl || 0), 0)) : START_DEPOSIT;
-  const pts = [eq];
-  subset.forEach(t => { eq += Number(t.pnl || 0); pts.push(eq); });
-
-  const minV = Math.min(...pts) - 2;
-  const maxV = Math.max(...pts) + 2;
-  const span = Math.max(maxV - minV, 1);
-  const W = 340, H = 140, pad = 10;
-  const coords = pts.map((v, i) => {
-    const x = pad + (pts.length > 1 ? (i / (pts.length - 1)) * (W - pad * 2) : (W - pad * 2) / 2);
-    const y = H - pad - ((v - minV) / span) * (H - pad * 2);
-    return [x, y];
+  const pts = [{ eq, label: PERIOD === 'bot' ? 'Старт бота (15.12)' : 'Старт ($313.03)', pnl: null, date: '' }];
+  subset.forEach(t => {
+    eq += Number(t.pnl || 0);
+    pts.push({
+      eq,
+      label: `${t.symbol.replace('USDT','')} ${t.side}`,
+      pnl: Number(t.pnl || 0),
+      date: t.date || ''
+    });
   });
-  const lineD = coords.map((c, i) => (i === 0 ? 'M' : 'L') + c[0].toFixed(1) + ',' + c[1].toFixed(1)).join(' ');
-  const areaD = lineD + ` L${coords[coords.length-1][0].toFixed(1)},${H} L${coords[0][0].toFixed(1)},${H} Z`;
-  const isUp = pts[pts.length - 1] >= pts[0];
+
+  const vals = pts.map(p => p.eq);
+  const minV = Math.min(...vals) - 2;
+  const maxV = Math.max(...vals) + 2;
+  const span = Math.max(maxV - minV, 1);
+  const W = 340, H = 148, padX = 10, padY = 12;
+  const coords = pts.map((p, i) => {
+    const x = padX + (pts.length > 1 ? (i / (pts.length - 1)) * (W - padX * 2) : (W - padX * 2) / 2);
+    const y = H - padY - ((p.eq - minV) / span) * (H - padY * 2);
+    return { x, y, ...p };
+  });
+  const lineD = coords.map((c, i) => (i === 0 ? 'M' : 'L') + c.x.toFixed(1) + ',' + c.y.toFixed(1)).join(' ');
+  const areaD = lineD + ` L${coords[coords.length-1].x.toFixed(1)},${H} L${coords[0].x.toFixed(1)},${H} Z`;
+  const isUp = vals[vals.length - 1] >= vals[0];
   const col = isUp ? '#00e599' : '#ff4757';
 
-  document.getElementById('chartRange').textContent = `${fmtUsd(pts[0])} → ${fmtUsd(pts[pts.length-1])}`;
-  document.getElementById('equityChart').innerHTML = `
-    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
+  document.getElementById('chartRange').textContent = `${fmtUsd(vals[0])} → ${fmtUsd(vals[vals.length-1])}`;
+  const lastC = coords[coords.length - 1];
+  const tipEl = document.getElementById('chartTip');
+  const setTip = (c) => {
+    const pnlStr = c.pnl === null ? '' : `<span class="${c.pnl >= 0 ? 'pos' : 'neg'}">${fmtUsd(c.pnl, true)}</span>`;
+    tipEl.innerHTML = `<span><b>${fmtUsd(c.eq)}</b> · ${c.label} ${pnlStr}</span><span style="color:var(--text-3);font-size:11px;">${c.date}</span>`;
+  };
+  setTip(lastC);
+
+  const box = document.getElementById('equityChart');
+  box.innerHTML = `
+    <svg id="eqSvg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
       <defs>
         <linearGradient id="eqGrad" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0%" stop-color="${col}" stop-opacity="0.32"/>
@@ -572,8 +597,35 @@ function renderOverview() {
       </defs>
       <path d="${areaD}" fill="url(#eqGrad)"/>
       <path d="${lineD}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="${coords[coords.length-1][0]}" cy="${coords[coords.length-1][1]}" r="4" fill="${col}"/>
+      <line id="eqCross" x1="${lastC.x}" y1="0" x2="${lastC.x}" y2="${H}" stroke="rgba(255,255,255,0.28)" stroke-width="1" stroke-dasharray="3 3"/>
+      <circle id="eqDotHalo" cx="${lastC.x}" cy="${lastC.y}" r="8" fill="${col}" fill-opacity="0.22"/>
+      <circle id="eqDot" cx="${lastC.x}" cy="${lastC.y}" r="4.2" fill="${col}" stroke="#0b0b0d" stroke-width="1.5"/>
     </svg>`;
+
+  const svg = document.getElementById('eqSvg');
+  const cross = document.getElementById('eqCross');
+  const dot = document.getElementById('eqDot');
+  const halo = document.getElementById('eqDotHalo');
+  const handlePtr = (clientX) => {
+    const rect = svg.getBoundingClientRect();
+    const relX = Math.max(0, Math.min(1, (clientX - rect.left) / Math.max(rect.width, 1)));
+    const idx = Math.round(relX * (coords.length - 1));
+    const c = coords[idx];
+    if (!c) return;
+    cross.setAttribute('x1', c.x); cross.setAttribute('x2', c.x);
+    dot.setAttribute('cx', c.x); dot.setAttribute('cy', c.y);
+    halo.setAttribute('cx', c.x); halo.setAttribute('cy', c.y);
+    setTip(c);
+  };
+  svg.addEventListener('mousemove', (e) => handlePtr(e.clientX));
+  svg.addEventListener('mouseleave', () => {
+    cross.setAttribute('x1', lastC.x); cross.setAttribute('x2', lastC.x);
+    dot.setAttribute('cx', lastC.x); dot.setAttribute('cy', lastC.y);
+    halo.setAttribute('cx', lastC.x); halo.setAttribute('cy', lastC.y);
+    setTip(lastC);
+  });
+  svg.addEventListener('touchstart', (e) => { if (e.touches[0]) handlePtr(e.touches[0].clientX); }, { passive: true });
+  svg.addEventListener('touchmove', (e) => { if (e.touches[0]) handlePtr(e.touches[0].clientX); }, { passive: true });
 }
 
 function renderTrades() {
