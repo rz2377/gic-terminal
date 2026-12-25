@@ -815,7 +815,7 @@
       "key": "SOL|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798207200000,
+      "last_checked_ts": 1798210800000,
       "symbol": "SOL",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -830,7 +830,7 @@
       "tp1_hit": false,
       "result_r": 0.0,
       "mfe_r": 1.12,
-      "mae_r": 0.02,
+      "mae_r": 0.2,
       "user_action": null
     },
     {
@@ -838,7 +838,7 @@
       "key": "HYPE|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798207200000,
+      "last_checked_ts": 1798210800000,
       "symbol": "HYPE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -853,7 +853,7 @@
       "tp1_hit": false,
       "result_r": 0.0,
       "mfe_r": 0.41,
-      "mae_r": 0.59,
+      "mae_r": 0.65,
       "user_action": null
     },
     {
@@ -861,7 +861,7 @@
       "key": "BNB|1H|EMA_FAN|LONG|1798174800000",
       "ts": 1798174800000,
       "sent_ts": 1798178505662,
-      "last_checked_ts": 1798207200000,
+      "last_checked_ts": 1798210800000,
       "symbol": "BNB",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -876,7 +876,7 @@
       "tp1_hit": false,
       "result_r": 0.0,
       "mfe_r": 0.92,
-      "mae_r": 0.27,
+      "mae_r": 0.48,
       "user_action": null
     },
     {
@@ -884,7 +884,7 @@
       "key": "DOGE|1H|EMA_FAN|LONG|1798182000000",
       "ts": 1798182000000,
       "sent_ts": 1798185617480,
-      "last_checked_ts": 1798207200000,
+      "last_checked_ts": 1798210800000,
       "symbol": "DOGE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -899,7 +899,7 @@
       "tp1_hit": false,
       "result_r": 0.0,
       "mfe_r": 0.78,
-      "mae_r": 0.52,
+      "mae_r": 0.89,
       "user_action": null
     }
   ],
@@ -927,11 +927,11 @@
     ]
   },
   "macro_cache": {
-    "fetched_at": 1798198526.4251695,
+    "fetched_at": 1798214496.0577743,
     "fng": 15,
     "fng_label": "Экстр. страх",
-    "btc_d": 54.62,
-    "prev_btc_d": 54.46
+    "btc_d": 54.48,
+    "prev_btc_d": 54.62
   },
   "commands_registered": true,
   "awaiting_input": null
