@@ -813,7 +813,7 @@
       "key": "SOL|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798167600000,
+      "last_checked_ts": 1798171200000,
       "symbol": "SOL",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -836,7 +836,7 @@
       "key": "HYPE|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798167600000,
+      "last_checked_ts": 1798171200000,
       "symbol": "HYPE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -866,7 +866,7 @@
     "send_charts": true
   },
   "news_cache": {
-    "fetched_at": 1798153296.8582954,
+    "fetched_at": 1798174903.495402,
     "events": [
       {
         "title": "Core PCE Price Index m/m",
