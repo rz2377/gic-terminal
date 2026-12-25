@@ -813,7 +813,7 @@
       "key": "SOL|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798160400000,
+      "last_checked_ts": 1798164000000,
       "symbol": "SOL",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -827,7 +827,7 @@
       "status": "OPEN",
       "tp1_hit": false,
       "result_r": 0.0,
-      "mfe_r": 0.44,
+      "mfe_r": 0.49,
       "mae_r": 0.02,
       "user_action": null
     },
@@ -836,7 +836,7 @@
       "key": "HYPE|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798160400000,
+      "last_checked_ts": 1798164000000,
       "symbol": "HYPE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -879,11 +879,11 @@
     ]
   },
   "macro_cache": {
-    "fetched_at": 1798153296.9149313,
-    "fng": 13,
+    "fetched_at": 1798167700.75433,
+    "fng": 15,
     "fng_label": "Экстр. страх",
-    "btc_d": 54.36,
-    "prev_btc_d": 54.32
+    "btc_d": 54.46,
+    "prev_btc_d": 54.36
   },
   "commands_registered": true,
   "awaiting_input": null
