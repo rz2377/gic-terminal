@@ -815,7 +815,7 @@
       "key": "SOL|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798254000000,
+      "last_checked_ts": 1798257600000,
       "symbol": "SOL",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -830,7 +830,7 @@
       "tp1_hit": false,
       "result_r": 0.0,
       "mfe_r": 1.12,
-      "mae_r": 0.75,
+      "mae_r": 0.86,
       "user_action": null
     },
     {
@@ -838,7 +838,7 @@
       "key": "HYPE|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798254000000,
+      "last_checked_ts": 1798257600000,
       "symbol": "HYPE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -853,7 +853,7 @@
       "tp1_hit": false,
       "result_r": 0.0,
       "mfe_r": 0.41,
-      "mae_r": 0.65,
+      "mae_r": 0.71,
       "user_action": null
     },
     {
@@ -861,7 +861,7 @@
       "key": "BNB|1H|EMA_FAN|LONG|1798174800000",
       "ts": 1798174800000,
       "sent_ts": 1798178505662,
-      "last_checked_ts": 1798254000000,
+      "last_checked_ts": 1798257600000,
       "symbol": "BNB",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -876,7 +876,7 @@
       "tp1_hit": false,
       "result_r": 0.0,
       "mfe_r": 0.92,
-      "mae_r": 0.78,
+      "mae_r": 0.95,
       "user_action": null
     },
     {
