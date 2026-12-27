@@ -916,15 +916,11 @@
     "send_charts": true
   },
   "news_cache": {
-    "fetched_at": 1798329701.3117676,
+    "fetched_at": 1798353095.7465847,
     "events": [
       {
-        "title": "Core PCE Price Index m/m",
-        "date": "2026-12-23T08:30:00-05:00"
-      },
-      {
-        "title": "Final GDP q/q",
-        "date": "2026-12-23T08:30:00-05:00"
+        "title": "FOMC Meeting Minutes",
+        "date": "2026-12-30T14:00:00-05:00"
       }
     ]
   },
