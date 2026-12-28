@@ -841,7 +841,7 @@
       "key": "HYPE|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798430400000,
+      "last_checked_ts": 1798434000000,
       "symbol": "HYPE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -856,7 +856,7 @@
       "tp1_hit": false,
       "result_r": 0.0,
       "mfe_r": 0.41,
-      "mae_r": 0.71,
+      "mae_r": 0.85,
       "user_action": null
     },
     {
@@ -955,11 +955,11 @@
     ]
   },
   "macro_cache": {
-    "fetched_at": 1798423298.9084227,
+    "fetched_at": 1798437699.672364,
     "fng": 13,
     "fng_label": "Экстр. страх",
-    "btc_d": 55.24,
-    "prev_btc_d": 55.46
+    "btc_d": 55.11,
+    "prev_btc_d": 55.24
   },
   "commands_registered": true,
   "awaiting_input": null
