@@ -841,7 +841,7 @@
       "key": "HYPE|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798416000000,
+      "last_checked_ts": 1798419600000,
       "symbol": "HYPE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -864,7 +864,7 @@
       "key": "BNB|1H|EMA_FAN|LONG|1798174800000",
       "ts": 1798174800000,
       "sent_ts": 1798178505662,
-      "last_checked_ts": 1798416000000,
+      "last_checked_ts": 1798419600000,
       "symbol": "BNB",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -953,11 +953,11 @@
     ]
   },
   "macro_cache": {
-    "fetched_at": 1798408800.0760303,
-    "fng": 16,
+    "fetched_at": 1798423298.9084227,
+    "fng": 13,
     "fng_label": "Экстр. страх",
-    "btc_d": 55.46,
-    "prev_btc_d": 55.51
+    "btc_d": 55.24,
+    "prev_btc_d": 55.46
   },
   "commands_registered": true,
   "awaiting_input": null
