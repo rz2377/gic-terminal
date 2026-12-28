@@ -841,7 +841,7 @@
       "key": "HYPE|1H|EMA_FAN|LONG|1798149600000",
       "ts": 1798149600000,
       "sent_ts": 1798153309986,
-      "last_checked_ts": 1798434000000,
+      "last_checked_ts": 1798437600000,
       "symbol": "HYPE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -856,7 +856,7 @@
       "tp1_hit": false,
       "result_r": 0.0,
       "mfe_r": 0.41,
-      "mae_r": 0.85,
+      "mae_r": 0.92,
       "user_action": null
     },
     {
@@ -946,7 +946,7 @@
     "send_charts": true
   },
   "news_cache": {
-    "fetched_at": 1798418759.4199839,
+    "fetched_at": 1798441313.6090236,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
