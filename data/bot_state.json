@@ -121,7 +121,9 @@
     "HYPE|1H|EMA_FAN|LONG|1798149600000",
     "BNB|1H|EMA_FAN|LONG|1798174800000",
     "DOGE|1H|EMA_FAN|LONG|1798182000000",
-    "AAVE|1H|EMA_FAN|LONG|1798372800000"
+    "AAVE|1H|EMA_FAN|LONG|1798372800000",
+    "SUI|1H|EMA_FAN|SHORT|1798592400000",
+    "DOGE|1H|EMA_FAN|SHORT|1798592400000"
   ],
   "signals_log": [
     {
@@ -935,6 +937,52 @@
       "user_action": "ENTERED",
       "exit_price": 93.7713,
       "closed_ts": 1798376400000
+    },
+    {
+      "id": "SUI_1798592400",
+      "key": "SUI|1H|EMA_FAN|SHORT|1798592400000",
+      "ts": 1798592400000,
+      "sent_ts": 1798596122357,
+      "last_checked_ts": 1798592400000,
+      "symbol": "SUI",
+      "tf": "1H",
+      "strategy": "EMA-веер 100/7/14/28",
+      "side": "SHORT",
+      "entry": 0.54843,
+      "stop": 0.5593986,
+      "tp1": 0.5264928,
+      "tp2": 0.5155242,
+      "score": 9,
+      "verdict": "SKIP",
+      "status": "OPEN",
+      "tp1_hit": false,
+      "result_r": 0.0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "user_action": null
+    },
+    {
+      "id": "DOGE_1798592400",
+      "key": "DOGE|1H|EMA_FAN|SHORT|1798592400000",
+      "ts": 1798592400000,
+      "sent_ts": 1798596122357,
+      "last_checked_ts": 1798592400000,
+      "symbol": "DOGE",
+      "tf": "1H",
+      "strategy": "EMA-веер 100/7/14/28",
+      "side": "SHORT",
+      "entry": 0.046155,
+      "stop": 0.047078100000000005,
+      "tp1": 0.044308799999999995,
+      "tp2": 0.04338569999999999,
+      "score": 9,
+      "verdict": "SKIP",
+      "status": "OPEN",
+      "tp1_hit": false,
+      "result_r": 0.0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "user_action": null
     }
   ],
   "last_update_id": 475632913,
@@ -948,7 +996,7 @@
     "send_charts": true
   },
   "news_cache": {
-    "fetched_at": 1798574496.9020572,
+    "fetched_at": 1798596115.3053317,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
