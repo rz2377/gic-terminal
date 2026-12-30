@@ -968,7 +968,7 @@
       "key": "DOGE|1H|EMA_FAN|SHORT|1798592400000",
       "ts": 1798592400000,
       "sent_ts": 1798596122357,
-      "last_checked_ts": 1798617600000,
+      "last_checked_ts": 1798621200000,
       "symbol": "DOGE",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -983,7 +983,7 @@
       "tp1_hit": false,
       "result_r": 0.0,
       "mfe_r": 0.56,
-      "mae_r": 0.84,
+      "mae_r": 0.9,
       "user_action": null
     }
   ],
