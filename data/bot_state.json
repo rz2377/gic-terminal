@@ -124,7 +124,8 @@
     "AAVE|1H|EMA_FAN|LONG|1798372800000",
     "SUI|1H|EMA_FAN|SHORT|1798592400000",
     "DOGE|1H|EMA_FAN|SHORT|1798592400000",
-    "ETH|1H|EMA_FAN|LONG|1798668000000"
+    "ETH|1H|EMA_FAN|LONG|1798668000000",
+    "BNB|1H|EMA_FAN|LONG|1798711200000"
   ],
   "signals_log": [
     {
@@ -994,7 +995,7 @@
       "key": "ETH|1H|EMA_FAN|LONG|1798668000000",
       "ts": 1798668000000,
       "sent_ts": 1798671709043,
-      "last_checked_ts": 1798707600000,
+      "last_checked_ts": 1798711200000,
       "symbol": "ETH",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -1012,6 +1013,29 @@
       "mae_r": 0.0,
       "user_action": null,
       "tp1_ts": 1798678800000
+    },
+    {
+      "id": "BNB_1798711200",
+      "key": "BNB|1H|EMA_FAN|LONG|1798711200000",
+      "ts": 1798711200000,
+      "sent_ts": 1798714912527,
+      "last_checked_ts": 1798711200000,
+      "symbol": "BNB",
+      "tf": "1H",
+      "strategy": "EMA-веер 100/7/14/28",
+      "side": "LONG",
+      "entry": 474.11,
+      "stop": 464.6278,
+      "tp1": 493.0744000000001,
+      "tp2": 502.5566000000001,
+      "score": 9,
+      "verdict": "SKIP",
+      "status": "OPEN",
+      "tp1_hit": false,
+      "result_r": 0.0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "user_action": null
     }
   ],
   "last_update_id": 475632913,
