@@ -126,7 +126,8 @@
     "DOGE|1H|EMA_FAN|SHORT|1798592400000",
     "ETH|1H|EMA_FAN|LONG|1798668000000",
     "BNB|1H|EMA_FAN|LONG|1798711200000",
-    "LINK|1H|EMA_FAN|LONG|1798718400000"
+    "LINK|1H|EMA_FAN|LONG|1798718400000",
+    "DOGE|1H|RANGE_SR|LONG|1798754400000"
   ],
   "signals_log": [
     {
@@ -1066,6 +1067,29 @@
       "user_action": null,
       "exit_price": 7.6179161944797995,
       "closed_ts": 1798729200000
+    },
+    {
+      "id": "DOGE_1798754400",
+      "key": "DOGE|1H|RANGE_SR|LONG|1798754400000",
+      "ts": 1798754400000,
+      "sent_ts": 1798758102509,
+      "last_checked_ts": 1798754400000,
+      "symbol": "DOGE",
+      "tf": "1H",
+      "strategy": "Боковик (Отбой от 4H П/С + RSI)",
+      "side": "LONG",
+      "entry": 0.046347,
+      "stop": 0.04542006,
+      "tp1": 0.04820088,
+      "tp2": 0.04912782,
+      "score": 10,
+      "verdict": "SKIP",
+      "status": "OPEN",
+      "tp1_hit": false,
+      "result_r": 0.0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "user_action": null
     }
   ],
   "last_update_id": 475632913,
