@@ -994,7 +994,7 @@
       "key": "ETH|1H|EMA_FAN|LONG|1798668000000",
       "ts": 1798668000000,
       "sent_ts": 1798671709043,
-      "last_checked_ts": 1798689600000,
+      "last_checked_ts": 1798693200000,
       "symbol": "ETH",
       "tf": "1H",
       "strategy": "EMA-веер 100/7/14/28",
@@ -1034,11 +1034,11 @@
     ]
   },
   "macro_cache": {
-    "fetched_at": 1798681993.229671,
+    "fetched_at": 1798696898.326953,
     "fng": 19,
     "fng_label": "Экстр. страх",
-    "btc_d": 54.88,
-    "prev_btc_d": 54.37
+    "btc_d": 54.94,
+    "prev_btc_d": 54.88
   },
   "commands_registered": true,
   "awaiting_input": null
