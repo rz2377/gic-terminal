@@ -1073,7 +1073,7 @@
       "key": "DOGE|1H|RANGE_SR|LONG|1798754400000",
       "ts": 1798754400000,
       "sent_ts": 1798758102509,
-      "last_checked_ts": 1798772400000,
+      "last_checked_ts": 1798776000000,
       "symbol": "DOGE",
       "tf": "1H",
       "strategy": "Боковик (Отбой от 4H П/С + RSI)",
@@ -1095,7 +1095,7 @@
   "last_update_id": 475632913,
   "commands_version": 6,
   "last_weekly_report": "2026-W52",
-  "last_monthly_report": "",
+  "last_monthly_report": "2027-01",
   "settings": {
     "deposit_usd": 300.0,
     "risk_pct": 1.0,
