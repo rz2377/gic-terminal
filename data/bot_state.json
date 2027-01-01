@@ -1112,11 +1112,11 @@
     ]
   },
   "macro_cache": {
-    "fetched_at": 1798759893.046094,
+    "fetched_at": 1798774294.5507677,
     "fng": 19,
     "fng_label": "Экстр. страх",
     "btc_d": 54.44,
-    "prev_btc_d": 54.46
+    "prev_btc_d": 54.44
   },
   "commands_registered": true,
   "awaiting_input": null
