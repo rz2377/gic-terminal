@@ -1073,7 +1073,7 @@
       "key": "DOGE|1H|RANGE_SR|LONG|1798754400000",
       "ts": 1798754400000,
       "sent_ts": 1798758102509,
-      "last_checked_ts": 1798815600000,
+      "last_checked_ts": 1798819200000,
       "symbol": "DOGE",
       "tf": "1H",
       "strategy": "Боковик (Отбой от 4H П/С + RSI)",
@@ -1103,7 +1103,7 @@
     "send_charts": true
   },
   "news_cache": {
-    "fetched_at": 1798799493.5474682,
+    "fetched_at": 1798822890.186073,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
