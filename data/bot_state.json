@@ -1073,7 +1073,7 @@
       "key": "DOGE|1H|RANGE_SR|LONG|1798754400000",
       "ts": 1798754400000,
       "sent_ts": 1798758102509,
-      "last_checked_ts": 1798797600000,
+      "last_checked_ts": 1798801200000,
       "symbol": "DOGE",
       "tf": "1H",
       "strategy": "Боковик (Отбой от 4H П/С + RSI)",
@@ -1087,7 +1087,7 @@
       "status": "OPEN",
       "tp1_hit": false,
       "result_r": 0.0,
-      "mfe_r": 0.37,
+      "mfe_r": 0.41,
       "mae_r": 0.54,
       "user_action": null
     }
@@ -1112,11 +1112,11 @@
     ]
   },
   "macro_cache": {
-    "fetched_at": 1798788709.0120175,
+    "fetched_at": 1798804892.624663,
     "fng": 19,
     "fng_label": "Экстр. страх",
-    "btc_d": 54.43,
-    "prev_btc_d": 54.44
+    "btc_d": 55.27,
+    "prev_btc_d": 54.43
   },
   "commands_registered": true,
   "awaiting_input": null
