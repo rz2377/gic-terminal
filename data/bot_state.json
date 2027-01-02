@@ -1105,7 +1105,7 @@
     "send_charts": true
   },
   "news_cache": {
-    "fetched_at": 1798844494.3586118,
+    "fetched_at": 1798867895.4553912,
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -1114,11 +1114,11 @@
     ]
   },
   "macro_cache": {
-    "fetched_at": 1798851693.6784146,
+    "fetched_at": 1798867895.5438812,
     "fng": 12,
     "fng_label": "Экстр. страх",
-    "btc_d": 53.65,
-    "prev_btc_d": 54.12
+    "btc_d": 53.77,
+    "prev_btc_d": 53.65
   },
   "commands_registered": true,
   "awaiting_input": null
